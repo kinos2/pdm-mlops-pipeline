@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+# Local test & pipeline outputs
+.pytest_cache/
+.ruff_cache/
+local_outputs/
