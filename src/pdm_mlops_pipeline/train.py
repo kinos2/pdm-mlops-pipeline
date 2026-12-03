@@ -103,6 +103,7 @@ def run_training(
     test_path.parent.mkdir(parents=True, exist_ok=True)
     test_df.to_csv(test_path, index=False)
 
+    
     return {
         "train_rows": len(X_train),
         "test_rows": len(X_test),
