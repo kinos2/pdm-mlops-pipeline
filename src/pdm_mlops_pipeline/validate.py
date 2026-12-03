@@ -21,7 +21,9 @@ from pdm_mlops_pipeline.config import (
 )
 
 
-def validate_dataframe(df: pd.DataFrame, min_rows: int = MIN_ROW_COUNT) -> dict[str, Any]:
+def validate_dataframe(
+    df: pd.DataFrame, min_rows: int = MIN_ROW_COUNT
+) -> dict[str, Any]:
     """DataFrameを検証し、1つでも異常があれば原因を明示してValueErrorで停止する。"""
     errors: list[str] = []
 
@@ -47,7 +49,9 @@ def validate_dataframe(df: pd.DataFrame, min_rows: int = MIN_ROW_COUNT) -> dict[
     else:
         invalid_types = sorted(set(df["Type"].dropna().unique()) - ALLOWED_TYPES)
         if invalid_types:
-            errors.append(f"'Type'列に不正なカテゴリ値が含まれています: {invalid_types}")
+            errors.append(
+                f"'Type'列に不正なカテゴリ値が含まれています: {invalid_types}"
+            )
 
     # 5. 数値列の型と物理的範囲チェック
     for col in NUMERIC_FEATURES:
@@ -75,7 +79,9 @@ def validate_dataframe(df: pd.DataFrame, min_rows: int = MIN_ROW_COUNT) -> dict[
 
     # 異常が1つでもあれば、全違反理由をまとめて緊急停止
     if errors:
-        raise ValueError("データ検証に失敗したため処理を停止します:\n- " + "\n- ".join(errors))
+        raise ValueError(
+            "データ検証に失敗したため処理を停止します:\n- " + "\n- ".join(errors)
+        )
 
     failure_count = int((df[TARGET_COLUMN] == 1).sum())
     failure_rate = float(failure_count / row_count) if row_count > 0 else 0.0
