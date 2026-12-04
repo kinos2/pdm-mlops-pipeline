@@ -74,7 +74,7 @@ def validate_dataframe(
         unique_targets = set(df[TARGET_COLUMN].dropna().unique())
         if not unique_targets.issubset(ALLOWED_TARGETS):
             errors.append(
-                f"'{TARGET_COLUMN}'列に許可外のラベルが含まれています: {sorted(unique_targets)}"
+                f"'{TARGET_COLUMN}'列に許可外のラベルが含まれています: {sorted(unique_targets)}"  # noqa: E501
             )
 
     # 異常が1つでもあれば、全違反理由をまとめて緊急停止
@@ -110,7 +110,7 @@ def run_validation(
     df = pd.read_csv(input_path)
     report = validate_dataframe(df, min_rows=min_rows)
 
-    # リーク列（TWF〜RNF）とID列を除外し、安全な列だけをコピーして保存（pandas 3.x CoW対応）
+    # リーク列（TWF〜RNF）とID列を除外し、安全な列だけをコピーして保存（pandas 3.x CoW対応）  # noqa: E501
     clean_df = df[FEATURE_COLUMNS + [TARGET_COLUMN]].copy()
 
     out_csv = Path(validated_csv_path)

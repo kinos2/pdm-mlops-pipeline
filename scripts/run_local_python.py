@@ -35,7 +35,7 @@ def main() -> None:
         report_json_path=out_dir / "validation_report.json",
     )
     print(
-        f"検証結果: {val_report['status']} (行数: {val_report['row_count']}, 故障件数: {val_report['failure_count']})"
+        f"検証結果: {val_report['status']} (行数: {val_report['row_count']}, 故障件数: {val_report['failure_count']})"  # noqa: E501
     )
 
     print("\n=== [Step 2/3] モデル学習を開始 ===")
@@ -45,7 +45,7 @@ def main() -> None:
         test_csv_output_path=out_dir / "test_data.csv",
     )
     print(
-        f"学習完了: train={train_summary['train_rows']}行, test={train_summary['test_rows']}行"
+        f"学習完了: train={train_summary['train_rows']}行, test={train_summary['test_rows']}行"  # noqa: E501
     )
 
     print("\n=== [Step 3/3] 評価＆合格判定ゲートを開始 ===")

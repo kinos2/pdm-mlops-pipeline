@@ -25,3 +25,23 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+indent-width = 4
+extend-exclude = ["*.md", "local_outputs"]
+
+[tool.ruff.lint]
+# E: PEP8基本エラー / W: 警告 / F: 未使用や未定義などのバグ
+# I: import文の自動並び替え / B: 潜在的なバグ検出
+select = ["E", "W", "F", "I", "B"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
