@@ -1,3 +1,5 @@
+
+```json
 {
   "gate_status": "PASS",
   "passed": true,
@@ -21,3 +23,4 @@
     "true_positive_detected_failure": 46
   }
 }
+```
