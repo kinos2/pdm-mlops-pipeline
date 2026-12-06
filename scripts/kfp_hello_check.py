@@ -45,6 +45,7 @@ def hello_pipeline(message: str = "hello-pdm") -> float:
     )
     return step2.outputs["Output"]
 
+
 if __name__ == "__main__":
     out_dir = Path("local_outputs")
     out_dir.mkdir(exist_ok=True)
