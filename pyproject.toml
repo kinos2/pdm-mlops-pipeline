@@ -1,10 +1,10 @@
 [project]
 name = "pdm-mlops-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI4I 2020 予知保全データの検証・学習・合格判定ゲートを実装した KFP v2 パイプライン検証プロジェクト"
 readme = "README.md"
 authors = [
-    { name = "KINO", email = "chikara.kinoshita@gmail.com" }
+    { name = "KINO" }
 ]
 requires-python = ">=3.11"
 dependencies = [
@@ -12,9 +12,6 @@ dependencies = [
     "pandas>=3.1.1",
     "scikit-learn>=1.9.1",
 ]
-
-[project.scripts]
-pdm-mlops-pipeline = "pdm_mlops_pipeline:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
@@ -46,3 +43,4 @@ select = ["E", "W", "F", "I", "B"]
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+

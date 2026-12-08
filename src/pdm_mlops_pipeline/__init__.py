@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from pdm-mlops-pipeline!")
+"""AI4I 2020 予知保全パイプラインパッケージ。"""
