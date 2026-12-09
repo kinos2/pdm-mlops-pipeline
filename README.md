@@ -4,7 +4,8 @@ UCI公開の予知保全データ（AI4I 2020 Predictive Maintenance Dataset）�
 
 ## 動作デモ（約60〜75秒）
 
-<!-- ブロック4で、リポジトリをPublicにしたあとGitHubのWeb編集画面へMP4をドラッグ＆ドロップし、出てきたURLをこの行に単独で貼る -->
+
+https://github.com/user-attachments/assets/013829dc-3b5f-4204-8ee4-4857b260de47
 
 動画で確認できる内容：
 - `ruff check .` と `pytest -v`（全25本）の実行結果
