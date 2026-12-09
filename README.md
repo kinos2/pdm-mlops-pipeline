@@ -2,7 +2,7 @@
 
 UCI公開の予知保全データ（AI4I 2020 Predictive Maintenance Dataset）を使い、「データ検証（異常データでの停止）→ 学習 → 評価と合格判定ゲート」の3工程を Python と Kubeflow Pipelines v2（KFP v2）で組んだ検証用リポジトリ。
 
-## 動作デモ（約60〜75秒）
+## 動作デモ
 
 
 https://github.com/user-attachments/assets/013829dc-3b5f-4204-8ee4-4857b260de47
